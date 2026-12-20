@@ -21,3 +21,15 @@ patent application:
 
 **Method and Apparatus for Generating Highlight Video**  
 Korean Patent Application No. **10-2025-0172801**
+
+## Citation
+
+```bibtex
+@inproceedings{kim2025highlight,
+  title={Generating Highlight Videos of a User-Specified Length using Most Replayed Data},
+  author={Kim, Minsun and Lee, Dawon and Noh, Junyong},
+  booktitle={Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems},
+  year={2025},
+  doi={10.1145/3706598.3713880}
+}
+```

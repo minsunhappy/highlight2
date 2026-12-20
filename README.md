@@ -14,6 +14,10 @@ length using YouTube's Most Replayed Data (MRD). It identifies engaging
 moments and optimizes the editing path by adjusting segment durations
 to meet the requested video length.
 
+## YouTube API setup
+
+Before starting Jupyter or running scripts that use the YouTube API, set `YOUTUBE_API_KEY` in the launching shell. The scripts read the environment directly and do not automatically load `.env` files. See the [API key setup guide](API_KEY_SETUP.md).
+
 ## Patent Notice
 
 The technology presented in this work is the subject of a Korean

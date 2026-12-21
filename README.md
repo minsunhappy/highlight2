@@ -14,6 +14,11 @@ length using YouTube's Most Replayed Data (MRD). It identifies engaging
 moments and optimizes the editing path by adjusting segment durations
 to meet the requested video length.
 
+## User study analysis
+
+- [User Test A notebooks](survey_anyalysis/usertest_a/)
+- [User Test B notebooks](survey_anyalysis/usertest_b/)
+
 ## Patent Notice
 
 The technology presented in this work is the subject of a Korean
